@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
   "name": "洛雪音源",
-  "version": "3.8.1",
+  "version": "3.8.2",
   "description": "洛雪音源 - 多平台音乐搜索、歌单管理、音源管理",
   "author": "LX Team",
   "homepage": "",
@@ -21,7 +21,7 @@
     "inter-plugin"
   ],
   "updateUrl": "https://raw.githubusercontent.com/fly818/lxmusic-plugin-release/main/plugin.json",
-  "download_url": "https://github.com/fly818/lxmusic-plugin-release/releases/download/3.8.1/lxmusic.jsplugin.zip",
-  "entryHash": "3d93fadedaf8d30864c906b09a9110164c93d14d564d940b70e2a96f37e4d6a7",
-  "zipHash": "e4ace0c65040b7de7cd35f9df03ec7391de4f25f16c328abcacc7bd531029c50"
+  "download_url": "https://github.com/fly818/lxmusic-plugin-release/releases/download/3.8.2/lxmusic.jsplugin.zip",
+  "entryHash": "e8240a671c8736529224577fd6e2f1a2b287f23599368980d2320acf2fbb0b8c",
+  "zipHash": "c057725db1da29486848d67ef3e5075581db36fa3db8da3dd9e5e6774ca8261d"
 }
